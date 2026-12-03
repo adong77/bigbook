@@ -13,9 +13,9 @@
 
 * 工程菌株构建  
 
-<video src="https://jsxngx.seu.edu.cn/ResourceInformationFile/0a0353b4-3a52-4537-a5e5-4e5ccec660cf.mp4" controls width="800"> </video>
+<video src="https://jsxngx.seu.edu.cn/ResourceInformationFile/0a0353b4-3a52-4537-a5e5-4e5ccec660cf.mp4" controls width="640" height="360"> </video>
 
 
 * 发酵生产工艺  
 
-<video src="https://jsxngx.seu.edu.cn/ResourceInformationFile/5e13cd18-9ec5-4cd5-b556-2fb848e27290.mp4" controls width="800"> </video>
+<video src="https://jsxngx.seu.edu.cn/ResourceInformationFile/5e13cd18-9ec5-4cd5-b556-2fb848e27290.mp4" controls width="640" height="360"> </video>
