@@ -14,7 +14,11 @@
 
 * [📊统计学(Statistics)](Statistics/BasicStatistics.md)
     * [R语言入门](Statistics/R.md)
+    * [统计学习](Statistics/ML.md)
+
+* [🤖人工智能(AI)](AI/AI.md)
     * [机器学习](Statistics/ML.md)
+    * [大语言模型](AI/LLM.md)
 
 ### 📖BiG教程(Tutorials)
 * [第1章 分子生物学基础(Molecular Biology)](Tutorials/01MolecularBiology.md)
