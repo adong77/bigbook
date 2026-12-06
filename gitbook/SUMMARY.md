@@ -18,6 +18,7 @@
 
 * [🤖人工智能(AI)](AI/AI.md)
     * [机器学习](Statistics/ML.md)
+    * [深度学习](AI/DL.md)
     * [大语言模型](AI/LLM.md)
 
 ### 📖BiG教程(Tutorials)
