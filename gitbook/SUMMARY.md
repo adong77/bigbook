@@ -10,12 +10,12 @@
     * [Linux操作系统](ComputerScience/Linux.md)
     * [Python编程语言](ComputerScience/Python.md)
     * [Perl编程语言](ComputerScience/Perl.md)
-    * [算法基础](ComputerScience/DSA.md)
+    * [算法基础](ComputerScience/Algorithm.md)
 
 * [📊统计学(Statistics)](Statistics/StatsBasics.md)
     * [R语言入门](Statistics/R.md)
     * [统计学习](Statistics/ML.md)
-    * [数学基础](AI/maths.md)
+    * [数学基础](Statistics/maths.md)
 
 * [🤖人工智能(AI)](AI/AI.md)
     * [机器学习](Statistics/ML.md)
