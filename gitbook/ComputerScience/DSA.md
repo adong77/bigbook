@@ -1,10 +1,9 @@
-# 数据结构与算法(Data Structures and Algorithms)
+# 算法基础(Algorithms)
 
 > [!NOTE] "Alogrithms + Data Structures = Programs" --图灵奖获得者尼古拉斯·沃斯
 
-* Learn Data Structures and Algorithms: https://www.geeksforgeeks.org/learn-data-structures-and-algorithms-dsa-tutorial/
+* Learn Data Structures and Algorithms: [DSA tutorial](https://www.geeksforgeeks.org/learn-data-structures-and-algorithms-dsa-tutorial/)
 ![Introduction to Data Structures and Algorithms](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20221017172544/Introduction-to-Data-Structures-and-Algorithms-DSA.png)
-
 
 ## DP
 
@@ -40,5 +39,4 @@ P(Xn+1|X1=x1,X2=x2,…,Xn=xn)=P(Xn+1=x|Xn=xn)
 在某些情况下马尔科夫过程不足以描述我们希望发现的模式。回到之前那个天气的例子，一个隐居的人可能不能直观的观察到天气的情况，但是有一些海藻。民间的传说告诉我们海藻的状态在某种概率上是和天气的情况相关的。在这种情况下我们有两个状态集合，一个可以观察到的状态集合（海藻的状态）和一个隐藏的状态（天气的状况）。我们希望能找到一个算法可以根据海藻的状况和马尔科夫假设来预测天气的状况。这个算法就叫做隐马尔可夫模型(HMM)。
 隐马尔可夫模型 (Hidden Markov Model) 是一种统计模型，用来描述一个含有隐含未知参数的马尔可夫过程。对应的情况是状态不能直接观测到，叫作隐藏状态，而能观测到的是另一组变量，而这组变量又与隐藏状态有概率对应关系，所以是一个双随机过程。它是结构最简单的动态贝叶斯网，这是一种著名的有向图模型，主要用于时序数据建模，在语音识别、自然语言处理等领域有广泛应用。
 ![隐马尔可夫模型](../zx/image/HMM/image-3.png)
-
 
